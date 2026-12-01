@@ -1,151 +1,87 @@
-<h1 align="center">αвнιѕнєк <sup>〆</sup> тнσямσтнє</h1>
-<p align="center">
-  <a href="https://abhishekthormothe.in">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/thormotheabhishek">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:thormothe.abishek@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<a href="https://abhishekthormothe.in">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <img src="./assets/banner-light.svg" width="100%" alt="Abhishek Thormothe — I build backend, data and AI systems that survive the demo. Open to full-time roles." />
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://open.spotify.com/track/5TbzAWWc5eJaANpA9kfGCd">
-    <img src="https://img.shields.io/badge/Currently%20listening-♪%20Love%20Me%20Again%20%E2%80%94%20John%20Newman-191414?style=for-the-badge&logo=spotify&logoColor=1DB954" alt="Currently listening" />
-  </a>
+  <a href="https://abhishekthormothe.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" /><img src="./assets/link-portfolio-light.svg" width="32%" alt="Portfolio: abhishekthormothe.in" /></picture></a>
+  <a href="https://www.linkedin.com/in/thormotheabhishek"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><img src="./assets/link-linkedin-light.svg" width="32%" alt="LinkedIn" /></picture></a>
+  <a href="mailto:thormothe.abishek@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><img src="./assets/link-email-light.svg" width="32%" alt="Email" /></picture></a>
 </p>
+
+I build the parts of software that have to keep working after the demo: APIs, data pipelines, infrastructure, and lately, AI tools that explain what the rest of the system is doing.
+
+Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Druve Media. **Open to full-time software engineering roles** where I can own real problems alongside strong engineers.
+
+## Now building
+
+| | Project | What it does |
+|:--:|:--|:--|
+| 🛰️ | **[opscend](https://github.com/abhi2k4/opscend)** · [live](https://opscend.abhishekthormothe.in/) | Self-hosted deploy investigator. One timeline across Vercel, Railway and GitHub, plus a read-only AI that explains why a deploy broke. <br><sub>Python · TypeScript · Docker</sub> |
+| 🧭 | **[handovers](https://github.com/abhi2k4/handovers)** | People leave, their context shouldn't. A FalkorDB graph of everyone's work that finds what only one person knows and hands it to their successor, with sources and approval. <br><sub>Python · Cypher · FalkorDB · TypeScript</sub> |
+| 🔭 | **[oversightai](https://github.com/abhi2k4/oversightai)** · [site](https://www.oversightai.in/) | Change intelligence layer for DataHub. <br><sub>Python · TypeScript · DataHub</sub> |
+| 🛡️ | **[OverSight-AI](https://github.com/abhi2k4/OverSight-AI)** | Unified control plane for AI agents: oversight, data context and compliance on battle-tested open source. <br><sub>Python · JavaScript</sub> |
+| 📱 | **[Nudge](https://github.com/abhi2k4/Nudge)** | On-device, local-first AI companion for Android. You capture, Nudge remembers. <br><sub>Kotlin · Supabase</sub> |
+| ✋ | **[Copilot-MacOS](https://github.com/abhi2k4/Copilot-MacOS)** | Control your Mac with nothing but your hands. <br><sub>Python</sub> |
+
+<sub>More in [repositories](https://github.com/abhi2k4?tab=repositories) and on [abhishekthormothe.in](https://abhishekthormothe.in).</sub>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg" />
+  <img src="./assets/pulse-light.svg" width="100%" alt="Weekly contributions over the last year" />
+</picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=64748B&center=true&vCenter=true&width=650&lines=Software+Engineer;Full-Stack+%7C+Backend+%7C+Data+%7C+AI;Building+software+from+idea+to+production" alt="Introduction" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-extended.vercel.app/api?username=abhi2k4&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=A39B8F&icon_color=5B66FF&rank_icon=github&ring_color=5B66FF&include_all_commits=true&count_private=true" />
+    <img height="150" src="https://github-readme-stats-extended.vercel.app/api?username=abhi2k4&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=5E5850&icon_color=2F3CF5&rank_icon=github&ring_color=2F3CF5&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=abhi2k4&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=A39B8F&langs_count=8&exclude_repo=abhi2k4.github.io" />
+    <img height="150" src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=abhi2k4&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=5E5850&langs_count=8&exclude_repo=abhi2k4.github.io" alt="Most used languages" />
+  </picture>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhi2k4/abhi2k4/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/abhi2k4/abhi2k4/output/snake-light.svg" width="100%" alt="Contribution graph being eaten by a snake" />
+</picture>
 
-## 〆 About
+**Lately**
 
-Computer Engineering graduate building software across the stack. I focus on backend systems, data infrastructure, AI applications, and products that solve real problems.
+<!-- ACTIVITY:START -->
+- <sub>Dec 1</sub>&nbsp; Opened [#4](https://github.com/abhi2k4/know_about_me/pull/4) in [know_about_me](https://github.com/abhi2k4/know_about_me): Bone/ink/cobalt revamp: home, archive and journey
+- <sub>Nov 29</sub>&nbsp; Pushed to [flagmesh](https://github.com/gracelabsindia-official/flagmesh)
+- <sub>Nov 24</sub>&nbsp; Pushed to [opscend](https://github.com/abhi2k4/opscend)
+- <sub>Nov 24</sub>&nbsp; Opened [#17](https://github.com/abhi2k4/opscend/pull/17) in [opscend](https://github.com/abhi2k4/opscend): Accuracy evaluation set for the investigator (make eval)
+- <sub>Nov 23</sub>&nbsp; Opened [#10](https://github.com/abhi2k4/opscend/pull/10) in [opscend](https://github.com/abhi2k4/opscend): Self-hosted models, and a fix for old login cookies in the public demo
+- <sub>Nov 23</sub>&nbsp; Opened [#9](https://github.com/abhi2k4/opscend/pull/9) in [opscend](https://github.com/abhi2k4/opscend): Public demo: a private copy of the sample data per visitor
+<!-- ACTIVITY:END -->
 
-I enjoy working where **product engineering meets systems engineering** — taking ideas from early prototypes through APIs, databases, interfaces, integrations, infrastructure, and deployment.
+## Toolkit
 
-I'm particularly interested in problems involving data, automation, AI, and systems that need to work reliably beyond a local development environment.
-
-Currently looking for opportunities to work with strong engineers, own meaningful problems, and grow by shipping real software.
-
----
-
-## 〆 Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,nodejs,django,fastapi,tailwind,mongodb,mysql,docker,kafka,git,github,linux&perline=8&theme=dark" alt="Technologies" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,kotlin,swift,react,nextjs,nodejs,fastapi,django,tailwind&perline=12&theme=dark" alt="Languages and frameworks" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,mysql,kafka,docker,kubernetes,vercel,linux,git,githubactions&perline=12&theme=dark" alt="Data and infrastructure" />
 </p>
 
-<table align="center">
-<tr>
-<td valign="top" width="33%">
+**Where I like to work:** backend and system design · data pipelines, metadata and governance · LLM applications, agents and their observability · containers, messaging and deployment.
 
-**Languages**
+## How I work
 
-Java
-Python
-JavaScript
-TypeScript
-
-</td>
-
-<td valign="top" width="33%">
-
-**Development**
-
-React
-Node.js
-Django
-FastAPI
-REST APIs
-
-</td>
-
-<td valign="top" width="33%">
-
-**Systems**
-
-MongoDB
-MySQL
-Docker
-Kafka
-Linux
-
-</td>
-</tr>
-</table>
-
----
-
-## 〆 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats-extended.vercel.app/api?username=abhi2k4&show_icons=true&hide_border=true&bg_color=00000000&title_color=64748B&text_color=71717A&icon_color=2563EB&rank_icon=github&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=abhi2k4&layout=compact&hide_border=true&bg_color=00000000&title_color=64748B&text_color=71717A&langs_count=6" height="170" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhi2k4&bg_color=00000000&color=64748B&line=3B82F6&point=3B82F6&area=true&hide_border=true&radius=8" alt="Contribution Activity" />
-</p>
-
----
-
-## 〆 Engineering Interests
-
-```text
-PRODUCT
-  └── Interfaces · APIs · User Experience
-
-SYSTEMS
-  └── Backend · Architecture · Distributed Systems
-
-DATA
-  └── Pipelines · Metadata · Governance · Analytics
-
-AI
-  └── Agents · LLM Applications · Observability
-
-INFRASTRUCTURE
-  └── Containers · Messaging · Deployment · Reliability
-```
-
----
-
-## 〆 How I Work
-
-**Understand → Build → Break → Measure → Improve**
-
-I prefer learning through implementation rather than staying on the sidelines.
-
-I like building the first version, running into the difficult problems, understanding what actually failed, and improving the system from there.
-
-I care about:
-
-* Ownership over simply completing tasks
-* Simple solutions before unnecessary complexity
-* Understanding systems instead of blindly using abstractions
-* Shipping early and iterating
-* Writing software that can survive beyond the demo
+**Understand → build → break → measure → improve.** I'd rather ship a first version and learn from what fails than plan in the abstract. I value ownership over task completion, simple solutions before clever ones, understanding a system instead of trusting the abstraction, and software that survives contact with real users.
 
 ---
 
 <p align="center">
-  <a href="https://abhishekthormothe.in">
-    <strong>abhishekthormothe.in</strong>
-  </a>
-  <br>
-  <sub>✶ Software, systems, and things worth building.</sub>
-</p>
-
-<p align="center">
-  <sub>
-    <!-- LAST_UPDATED:START -->
-    Last updated: August 13, 2026
-    <!-- LAST_UPDATED:END -->
-  </sub>
+  <a href="https://abhishekthormothe.in"><strong>abhishekthormothe.in</strong></a>
+  <br />
+<!-- LAST_UPDATED:START -->
+<sub>Refreshed automatically · December 1, 2026</sub>
+<!-- LAST_UPDATED:END -->
 </p>

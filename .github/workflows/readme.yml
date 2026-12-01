@@ -1,0 +1,39 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/**, .github/workflows/readme.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Update pulse chart, activity feed and timestamp
+        run: node scripts/update-readme.mjs
+        env:
+          # Optional PROFILE_TOKEN (classic PAT, read:user) lets the pulse
+          # include private contributions; the default token counts public only.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore: refresh profile activity"
+          git push

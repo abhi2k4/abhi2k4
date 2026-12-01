@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="72" viewBox="0 0 288 72" role="img" aria-label="Portfolio">
+<style>.d{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect x=".5" y=".5" width="287" height="71" rx="14" fill="#2F3CF5" stroke="#2F3CF5"/>
+<text x="22" y="32" class="d" font-size="19" font-weight="700" letter-spacing="-.3" fill="#F2EDE4">Portfolio</text>
+<text x="22" y="53" class="m" font-size="12" fill="#C9CDFD">abhishekthormothe.in</text>
+<path d="M248 43 L262 29 M251 29 H262 V40" stroke="#F2EDE4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
