@@ -54,12 +54,12 @@ Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Dr
 **Lately**
 
 <!-- ACTIVITY:START -->
+- <sub>Dec 1</sub>&nbsp; Pushed to [know_about_me](https://github.com/abhi2k4/know_about_me)
+- <sub>Dec 1</sub>&nbsp; Pushed to [opscend](https://github.com/abhi2k4/opscend)
+- <sub>Dec 1</sub>&nbsp; Opened [#38](https://github.com/abhi2k4/opscend/pull/38) in [opscend](https://github.com/abhi2k4/opscend): Light mode for the console, on by default
+- <sub>Dec 1</sub>&nbsp; Opened [#5](https://github.com/abhi2k4/know_about_me/pull/5) in [know_about_me](https://github.com/abhi2k4/know_about_me): perf: smoother mobile scroll; toolkit reflects tools actually used
 - <sub>Dec 1</sub>&nbsp; Opened [#4](https://github.com/abhi2k4/know_about_me/pull/4) in [know_about_me](https://github.com/abhi2k4/know_about_me): Bone/ink/cobalt revamp: home, archive and journey
 - <sub>Nov 29</sub>&nbsp; Pushed to [flagmesh](https://github.com/gracelabsindia-official/flagmesh)
-- <sub>Nov 24</sub>&nbsp; Pushed to [opscend](https://github.com/abhi2k4/opscend)
-- <sub>Nov 24</sub>&nbsp; Opened [#17](https://github.com/abhi2k4/opscend/pull/17) in [opscend](https://github.com/abhi2k4/opscend): Accuracy evaluation set for the investigator (make eval)
-- <sub>Nov 23</sub>&nbsp; Opened [#10](https://github.com/abhi2k4/opscend/pull/10) in [opscend](https://github.com/abhi2k4/opscend): Self-hosted models, and a fix for old login cookies in the public demo
-- <sub>Nov 23</sub>&nbsp; Opened [#9](https://github.com/abhi2k4/opscend/pull/9) in [opscend](https://github.com/abhi2k4/opscend): Public demo: a private copy of the sample data per visitor
 <!-- ACTIVITY:END -->
 
 ## Toolkit
@@ -82,6 +82,6 @@ Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Dr
   <a href="https://abhishekthormothe.in"><strong>abhishekthormothe.in</strong></a>
   <br />
 <!-- LAST_UPDATED:START -->
-<sub>Refreshed automatically · December 1, 2026</sub>
+<sub>Refreshed automatically · December 2, 2026</sub>
 <!-- LAST_UPDATED:END -->
 </p>
