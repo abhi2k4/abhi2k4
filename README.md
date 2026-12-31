@@ -59,7 +59,6 @@ Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Dr
 - <sub>Dec 3</sub>&nbsp; Released [v0.1.0](https://github.com/abhi2k4/opscend/releases/tag/v0.1.0) of [opscend](https://github.com/abhi2k4/opscend)
 - <sub>Dec 1</sub>&nbsp; Pushed to [know_about_me](https://github.com/abhi2k4/know_about_me)
 - <sub>Dec 1</sub>&nbsp; Opened [#38](https://github.com/abhi2k4/opscend/pull/38) in [opscend](https://github.com/abhi2k4/opscend): Light mode for the console, on by default
-- <sub>Dec 1</sub>&nbsp; Opened [#5](https://github.com/abhi2k4/know_about_me/pull/5) in [know_about_me](https://github.com/abhi2k4/know_about_me): perf: smoother mobile scroll; toolkit reflects tools actually used
 <!-- ACTIVITY:END -->
 
 ## Toolkit
@@ -82,6 +81,6 @@ Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Dr
   <a href="https://abhishekthormothe.in"><strong>abhishekthormothe.in</strong></a>
   <br />
 <!-- LAST_UPDATED:START -->
-<sub>Refreshed automatically · December 31, 2026</sub>
+<sub>Refreshed automatically · January 1, 2027</sub>
 <!-- LAST_UPDATED:END -->
 </p>
