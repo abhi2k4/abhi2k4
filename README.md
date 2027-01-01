@@ -58,7 +58,6 @@ Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Dr
 - <sub>Dec 3</sub>&nbsp; Opened [#39](https://github.com/abhi2k4/opscend/pull/39) in [opscend](https://github.com/abhi2k4/opscend): fix: harden the login before going public
 - <sub>Dec 3</sub>&nbsp; Released [v0.1.0](https://github.com/abhi2k4/opscend/releases/tag/v0.1.0) of [opscend](https://github.com/abhi2k4/opscend)
 - <sub>Dec 1</sub>&nbsp; Pushed to [know_about_me](https://github.com/abhi2k4/know_about_me)
-- <sub>Dec 1</sub>&nbsp; Opened [#38](https://github.com/abhi2k4/opscend/pull/38) in [opscend](https://github.com/abhi2k4/opscend): Light mode for the console, on by default
 <!-- ACTIVITY:END -->
 
 ## Toolkit
