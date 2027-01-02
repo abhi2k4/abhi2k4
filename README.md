@@ -56,8 +56,6 @@ Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Dr
 <!-- ACTIVITY:START -->
 - <sub>Jan 1</sub>&nbsp; Pushed to [logistics-nav-system](https://github.com/abhi2k4/logistics-nav-system)
 - <sub>Dec 3</sub>&nbsp; Pushed to [opscend](https://github.com/abhi2k4/opscend)
-- <sub>Dec 3</sub>&nbsp; Opened [#39](https://github.com/abhi2k4/opscend/pull/39) in [opscend](https://github.com/abhi2k4/opscend): fix: harden the login before going public
-- <sub>Dec 3</sub>&nbsp; Released [v0.1.0](https://github.com/abhi2k4/opscend/releases/tag/v0.1.0) of [opscend](https://github.com/abhi2k4/opscend)
 <!-- ACTIVITY:END -->
 
 ## Toolkit
@@ -80,6 +78,6 @@ Computer Engineering graduate in Mumbai, previously SDE intern at EternIQ and Dr
   <a href="https://abhishekthormothe.in"><strong>abhishekthormothe.in</strong></a>
   <br />
 <!-- LAST_UPDATED:START -->
-<sub>Refreshed automatically · January 2, 2027</sub>
+<sub>Refreshed automatically · January 3, 2027</sub>
 <!-- LAST_UPDATED:END -->
 </p>
